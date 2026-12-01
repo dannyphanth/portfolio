@@ -14,4 +14,10 @@ export const SocialLinks: SocialInterface[] = [
     icon: Icons.gitHub,
     link: "https://github.com/dannyphanth",
   },
+  {
+    name: "LinkedIn",
+    username: "Daniel Caceres",
+    icon: Icons.linkedin,
+    link: "https://www.linkedin.com/in/daniel-caceres-7703b121b/",
+  },
 ];

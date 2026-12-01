@@ -30,6 +30,195 @@ export interface ProjectInterface {
 
 export const Projects: ProjectInterface[] = [
   {
+    id: "forge",
+    companyName: "Forge",
+    type: "Personal",
+    category: ["Full Stack", "AI/ML", "Web Dev"],
+    shortDescription:
+      "A mentorship platform in Next.js and TypeScript with an Ask AI feature built as pgvector RAG over mentors' own guides, streamed through Claude.",
+    techStack: ["Next.js", "Typescript", "React", "PostgreSQL", "Supabase", "pgvector", "OpenAI", "Claude", "Zod", "Vitest"],
+    startDate: new Date("2026-01-01"),
+    endDate: new Date("2026-12-31"),
+    companyLogoImg: "/projects/forge/logo.png",
+    pagesInfoArr: [
+      {
+        title: "Ask AI Chat",
+        description:
+          "Mentees ask questions and get streamed answers grounded in their mentor's published guides, with source chips linking back to the guide sections used.",
+        imgArr: ["/projects/forge/ask-ai.png"],
+      },
+      {
+        title: "Mentor Guides",
+        description:
+          "Mentors write and publish guides that are automatically chunked and embedded for search every time they're published or edited.",
+        imgArr: ["/projects/forge/guides.png"],
+      },
+      {
+        title: "Mentor and Mentee Dashboards",
+        description:
+          "Role-based views for mentors and mentees backed by a Postgres schema and API routes I designed.",
+        imgArr: ["/projects/forge/dashboard.png"],
+      },
+    ],
+    descriptionDetails: {
+      paragraphs: [
+        "Forge is a mentorship platform that pairs mentors with mentees. I built it in Next.js and TypeScript with Clerk auth and Postgres on Supabase, and designed the schema, role-based API routes, and Zod-validated inputs myself.",
+        "The main feature I built is Ask AI, a retrieval-augmented chat for mentees. Published mentor guides are split into heading-aware chunks of about 500 tokens, embedded with OpenAI's text-embedding-3-small, and stored in Postgres with pgvector. Search runs as HNSW cosine similarity scoped to the mentee's active mentor through a SECURITY DEFINER SQL function, so a mentee only ever retrieves their own mentor's content.",
+        "Answers stream back from Claude Sonnet over server-sent events with the last 10 turns of conversation history, and each answer stores the chunks it used so the UI can show source chips. Guides re-index automatically whenever they're published or edited.",
+        "The feature is covered by Vitest tests with Supabase and OpenAI mocked, including chunking, knowledge sync, chat status codes, and SSE event order.",
+      ],
+      bullets: [
+        "Built Ask AI as pgvector RAG: heading-aware chunks, OpenAI embeddings, and HNSW cosine search",
+        "Scoped retrieval to the mentee's active mentor through a SECURITY DEFINER SQL function",
+        "Streamed answers from Claude Sonnet over SSE with the last 10 turns of history",
+        "Re-indexed guides automatically on publish and edit",
+        "Designed the Postgres schema, role-based API routes, and Zod-validated inputs",
+        "Covered chunking, sync, status codes, and SSE ordering with Vitest",
+      ],
+    },
+  },
+  {
+    id: "ground-control-system",
+    companyName: "UAV Ground Control System",
+    type: "Professional",
+    category: ["Software Dev", "UI/UX"],
+    shortDescription:
+      "A cross-platform drone ground control system in C++ and Qt/QML, built with a team of 10 in collaboration with Lockheed Martin, tested in simulation and flown on a real drone.",
+    techStack: ["C++", "Qt", "QML", "Python", "MAVLink", "Git"],
+    startDate: new Date("2025-02-01"),
+    endDate: new Date("2026-05-01"),
+    companyLogoImg: "/projects/ground-control/logo.png",
+    pagesInfoArr: [
+      {
+        title: "Ground Control System Interface",
+        description:
+          "Cross-platform Qt (C++) GUI with an interactive map, telemetry display, and drone tracking panel.",
+        imgArr: ["/projects/ground-control/gcs-interface.png"],
+      },
+      {
+        title: "Multi-Drone Mission Planning",
+        description:
+          "Planning waypoint missions on the map and running them on multiple drones at once.",
+        imgArr: ["/projects/ground-control/mission-planning.png"],
+      },
+      {
+        title: "Live Flight Test",
+        description:
+          "Commanding a physical drone (arm, takeoff, waypoint) from the ground control system at the end-of-term flight test.",
+        imgArr: ["/projects/ground-control/flight-test.png"],
+      },
+    ],
+    descriptionDetails: {
+      paragraphs: [
+        "At Cal Poly Pomona's Autonomous Vehicle Lab, I worked on a team of 10 building a cross-platform ground control system for drones in object-oriented C++ with Qt/QML and Python. The project was a collaboration with Lockheed Martin, and we presented our progress to their engineers each semester.",
+        "My main area was multi-drone mission management and command-and-control: turning the waypoints an operator plans on the map into commands each drone executes. I also built the live tracking panel and map display that shows each drone's real-time MAVLink telemetry (battery, position, and connection status) received over UDP.",
+        "The hardest problem I worked on was a concurrency bug: starting a mission on a second drone interrupted the first one, because guided-mission state lived in a single shared slot. I replaced it with per-drone mission tracking and verified the fix by running concurrent missions against ArduPilot's SITL simulator.",
+        "At the end of the term we took the system to a flight field and used it to command a real drone for the first time: arm, takeoff, and fly a waypoint planned in the mission planner.",
+      ],
+      bullets: [
+        "Implemented multi-drone waypoint mission management and command-and-control (C2) logic",
+        "Fixed a concurrency bug by moving from a shared guided-state slot to per-drone mission tracking",
+        "Tested against ArduPilot SITL, then commanded a physical drone at a live flight test",
+        "Built the live tracking panel and map display for real-time MAVLink telemetry over UDP",
+        "Refactored the command menu bar into reusable QML components, from 526 to 177 lines",
+        "Presented progress to Lockheed Martin engineers each semester",
+      ],
+    },
+  },
+  {
+    id: "classassist",
+    companyName: "ClassAssist",
+    type: "Personal",
+    category: ["Full Stack", "AI/ML", "Frontend"],
+    shortDescription:
+      "BroncoHacks 2026 Best AI/ML Award (~50 teams): an AI classroom assistant that uses computer vision to flag student disengagement and generates notes on material students missed.",
+    githubLink: "https://github.com/Samuaray/ClassAssist.AI",
+    techStack: ["React", "Python", "Computer Vision"],
+    startDate: new Date("2026-05-01"),
+    endDate: new Date("2026-05-01"),
+    companyLogoImg: "/projects/classassist/logo.png",
+    pagesInfoArr: [
+      {
+        title: "Instructor Dashboard",
+        description:
+          "The frontend dashboard where the computer vision model's engagement signals show up during a live lecture.",
+        imgArr: ["/projects/classassist/dashboard.png"],
+      },
+      {
+        title: "Missed-Material Notes",
+        description:
+          "Notes generated from the lecture transcription for the parts students missed.",
+        imgArr: ["/projects/classassist/notes.png"],
+      },
+    ],
+    descriptionDetails: {
+      paragraphs: [
+        "ClassAssist is an AI-powered classroom assistant my team built at BroncoHacks 2026, where it won the Best AI/ML Award out of about 50 teams. It analyzes live lecture video with a computer vision model to flag when students are disengaged, and uses transcription to generate notes on the material they missed.",
+        "I built the frontend dashboard and integrated the computer vision model's output into it, so an instructor can see engagement signals as the lecture happens.",
+        "I also owned testing across the computer vision and transcription pipeline, writing test cases to validate that the generated notes actually covered the material students missed.",
+      ],
+      bullets: [
+        "Won the Best AI/ML Award at BroncoHacks 2026 (~50 teams)",
+        "Built the frontend dashboard and integrated the computer vision model's output",
+        "Owned testing across the computer vision and transcription pipeline",
+        "Wrote test cases validating note generation for missed material",
+      ],
+    },
+  },
+  {
+    id: "craftportal",
+    companyName: "CraftPortal",
+    type: "Professional",
+    category: ["Full Stack", "Frontend", "Web Dev"],
+    shortDescription:
+      "A B2B platform for custom millwork shops. I'm building v2 as one of two engineers, including most of the shop owner portal, shared React components, and auth security fixes.",
+    techStack: ["Typescript", "React", "Vite", "Material UI", "Supabase", "PostgreSQL", "Playwright", "Storybook", "Turborepo"],
+    startDate: new Date("2026-09-01"),
+    endDate: new Date("2026-12-31"),
+    companyLogoImg: "/projects/craftportal/logo.png",
+    pagesInfoArr: [
+      {
+        title: "Shop Dashboard",
+        description:
+          "Live counts of active and delivered projects, plus a list of projects needing attention because of near deadlines or overdue milestones.",
+        imgArr: ["/projects/craftportal/dashboard.png"],
+      },
+      {
+        title: "Proposal Wizard",
+        description:
+          "A four-step wizard for building a proposal (customer, line items, terms, review) that emails it to the customer when sent.",
+        imgArr: ["/projects/craftportal/proposal-wizard.png"],
+      },
+      {
+        title: "Projects and Milestones",
+        description:
+          "Project tracking with milestones that can be created, edited, and reordered.",
+        imgArr: ["/projects/craftportal/projects.png"],
+      },
+      {
+        title: "Component Library",
+        description:
+          "Shared React components documented in Storybook.",
+        imgArr: ["/projects/craftportal/storybook.png"],
+      },
+    ],
+    descriptionDetails: {
+      paragraphs: [
+        "CraftPortal is a B2B platform for custom millwork shops. A client's shop already runs on v1, and I'm one of two engineers building v2 in a TypeScript monorepo (React, Vite, Material UI, Turborepo) on Supabase (Postgres, Auth, Storage, Edge Functions). All work ships through code-reviewed pull requests and a GitHub Actions CI pipeline.",
+        "I built most of the shop owner portal: sign-in and password reset, customer management, a four-step proposal wizard that emails proposals through a Supabase edge function, project and milestone tracking, settings, and a live dashboard that flags at-risk projects. I also built shared React UI components for the monorepo's component library and documented them in Storybook.",
+        "On the security side, I closed an MFA bypass and a password-reset account enumeration leak in the auth flow, added Playwright end-to-end tests for login and password reset, and wrote a Postgres row-level security policy giving staff read-only access to customer data.",
+      ],
+      bullets: [
+        "Built most of the v2 shop owner portal in React and TypeScript",
+        "Built a four-step proposal wizard that emails proposals through a Supabase edge function",
+        "Built a live dashboard flagging projects with near deadlines or overdue milestones",
+        "Built shared React components documented in Storybook",
+        "Closed an MFA bypass and a password-reset account enumeration leak",
+        "Added Playwright end-to-end tests and a Postgres row-level security policy",
+      ],
+    },
+  },
+  {
     id: "resonant-health-ai",
     companyName: "Resonant Health AI",
     type: "Professional",
@@ -74,7 +263,7 @@ export const Projects: ProjectInterface[] = [
     ],
     descriptionDetails: {
       paragraphs: [
-        "As a Software Developer Intern at Resonant Health AI, I contributed to the development of an innovative clinical chatbot designed to streamline healthcare documentation processes. The project focused on creating a Next.js-based application that generates structured SOAP and H&P notes for healthcare professionals.",
+        "As a Software Engineer Intern at Resonant Health AI, I contributed to the development of an innovative clinical chatbot designed to streamline healthcare documentation processes. The project focused on creating a Next.js-based application that generates structured SOAP and H&P notes for healthcare professionals.",
         "I conducted extensive research on Electronic Health Record (EHR) standards and successfully integrated DrChrono's API using OAuth 2.0 to ensure HIPAA-compliant authentication and secure data access. This integration included implementing GET and POST endpoints for retrieving and updating client information, enabling seamless data flow between the clinical chatbot and the EHR system.",
         "The application features a modern, responsive UI built with React and TypeScript, providing healthcare professionals with an intuitive interface for generating clinical documentation. The backend services were developed and deployed on Azure, enabling real-time interaction with patient data while maintaining security and scalability through the DrChrono API integration.",
         "Key achievements include implementing secure authentication flows, developing scalable UI features, and ensuring compliance with healthcare data protection standards. The DrChrono API integration for client information management significantly improved clinical documentation efficiency and reduced the time healthcare professionals spend on administrative tasks.",
@@ -167,7 +356,6 @@ export const Projects: ProjectInterface[] = [
     category: ["Web Dev", "Full Stack", "UI/UX"],
     shortDescription:
       "Managed and maintained the club's official website, ensuring consistent uptime, performance, and mobile responsiveness with modern frameworks.",
-    websiteLink: "https://dsai-club.example.com",
     techStack: [
       "React",
       "Next.js",
@@ -176,7 +364,7 @@ export const Projects: ProjectInterface[] = [
       "CSS 3",
     ],
     startDate: new Date("2025-03-01"),
-    endDate: new Date("2025-12-31"),
+    endDate: new Date("2026-05-01"),
     companyLogoImg: "/projects/dsai-club/logo.png",
     pagesInfoArr: [
       {
@@ -221,47 +409,40 @@ export const Projects: ProjectInterface[] = [
     },
   },
   {
-    id: "ground-control-system",
-    companyName: "Ground Control System",
-    type: "Professional",
-    category: ["Software Dev", "Full Stack", "UI/UX"],
+    id: "oracle-andackathon",
+    companyName: "Your Next Local Hospital",
+    type: "Personal",
+    category: ["Data"],
     shortDescription:
-      "Collaborating with Lockheed Martin on a UAV-based wildfire suppression system, contributing to mission-critical drone software development with real-time telemetry visualization.",
-    websiteLink: "https://gcs.example.com",
-    techStack: [
-      "C++",
-      "Qt",
-      "Javascript",
-      "HTML 5",
-      "CSS 3",
-    ],
-    startDate: new Date("2025-02-01"),
-    endDate: new Date("2025-12-31"),
-    companyLogoImg: "/projects/ground-control/logo.png",
+      "1st place, Datathon Track at the Oracle AnDackaThon (10 teams): SQL analysis of San Francisco EMS dispatch data on Oracle Cloud to find gaps in healthcare access.",
+    techStack: ["SQL", "Oracle Cloud"],
+    startDate: new Date("2025-04-01"),
+    endDate: new Date("2025-04-01"),
+    companyLogoImg: "/projects/oracle-andackathon/logo.png",
     pagesInfoArr: [
       {
-        title: "Ground Control System Interface",
+        title: "EMS Dispatch Analysis",
         description:
-          "Cross-platform GUI using NASA's World Wind API and Qt (C++) featuring interactive map, telemetry data display, and drone tracking panel",
-        imgArr: ["/projects/ground-control/gcs-interface.png"],
+          "Oracle Spatial queries over San Francisco EMS dispatch data.",
+        imgArr: ["/projects/oracle-andackathon/analysis.png"],
+      },
+      {
+        title: "Final Presentation",
+        description:
+          "The analysis we presented to a panel of Oracle engineers.",
+        imgArr: ["/projects/oracle-andackathon/slides.png"],
       },
     ],
     descriptionDetails: {
       paragraphs: [
-        "As a Software Engineer on the Ground Control System project, our team is collaborating with Lockheed Martin on developing a UAV-based wildfire suppression system. This mission-critical project requires building robust, reliable software for drone operations in emergency response scenarios.",
-        "Our team is building a cross-platform GUI using NASA's World Wind API and Qt (C++) featuring an interactive map, telemetry data display, and drone tracking panel. The system provides operators with comprehensive flight data, including altitude, speed, battery status, and GPS coordinates, all displayed on an interactive 2D map interface.",
-        "A key technical goal is implementing long-distance drone teleoperation via DroneKit and XBee, enabling reliable remote mission execution even in challenging environments. The system will support autonomous flight modes while maintaining manual override capabilities for emergency situations.",
-        "The Ground Control System will play a crucial role in wildfire suppression operations, allowing operators to coordinate multiple UAVs, monitor fire progression, and deploy suppression resources with precision. The project demonstrates our team's ability to work with cutting-edge aerospace technology and contribute to systems that have real-world impact on public safety.",
+        "\"Your Next Local Hospital\" won 1st place in the Datathon Track at the Oracle AnDackaThon, out of 10 teams. We built it on Oracle Cloud Infrastructure, writing SQL queries with Oracle Spatial to analyze large-scale San Francisco EMS dispatch data and identify gaps in healthcare access.",
+        "We presented the analysis to a judging panel of Oracle engineers.",
       ],
       bullets: [
-        "Collaborating with Lockheed Martin on UAV-based wildfire suppression system development",
-        "Building cross-platform GUI using NASA's World Wind API and Qt (C++) with interactive map and telemetry display",
-        "Working towards implementing long-distance drone teleoperation via DroneKit and XBee for reliable remote mission execution",
-        "Enhancing operator situational awareness through interactive 2D map interface and drone tracking panel",
-        "Developing foundational interface components for future mission planning and flight path visualization",
-        "Creating specialized wildfire suppression interface for emergency response coordination",
-        "Supporting autonomous flight modes with manual override capabilities for emergency situations",
-        "Contributing to mission-critical software development for public safety applications",
+        "Won 1st place in the Datathon Track (10 teams)",
+        "Wrote SQL with Oracle Spatial over large-scale San Francisco EMS dispatch data",
+        "Identified gaps in healthcare access",
+        "Presented the analysis to Oracle engineers",
       ],
     },
   },

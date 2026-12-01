@@ -35,7 +35,7 @@ export const pagesConfig: PagesConfig = {
     description: "Showcasing impactful projects and technical achievements.",
     metadata: {
       title: "Projects",
-      description: "Daniel Caceres's projects in building web applications.",
+      description: "Daniel Caceres's projects, from full-stack web apps to drone ground control software.",
     },
   },
   contact: {

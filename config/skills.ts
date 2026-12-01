@@ -9,152 +9,172 @@ export interface skillsInterface {
 
 export const skillsUnsorted: skillsInterface[] = [
   {
-    name: "Next.js",
-    description:
-      "Effortlessly build dynamic apps with routing, layouts, loading UI, and API routes.",
-    rating: 5,
-    icon: Icons.nextjs,
-  },
-  {
-    name: "React",
-    description:
-      "Craft interactive user interfaces using components, state, props, and virtual DOM.",
-    rating: 5,
-    icon: Icons.react,
-  },
-  {
-    name: "GraphQL",
-    description:
-      "Fetch data precisely with a powerful query language for APIs and runtime execution.",
-    rating: 4,
-    icon: Icons.graphql,
-  },
-  {
-    name: "Nest.js",
-    description:
-      "Create scalable and modular applications with a progressive Node.js framework.",
-    rating: 4,
-    icon: Icons.nestjs,
-  },
-  {
-    name: "express.js",
-    description:
-      "Build web applications and APIs quickly using a fast, unopinionated Node.js framework.",
-    rating: 5,
-    icon: Icons.express,
-  },
-  {
-    name: "Node.js",
-    description:
-      "Run JavaScript on the server side, enabling dynamic and responsive applications.",
-    rating: 5,
-    icon: Icons.nodejs,
-  },
-  {
-    name: "MongoDB",
-    description:
-      "Store and retrieve data seamlessly with a flexible and scalable NoSQL database.",
-    rating: 5,
-    icon: Icons.mongodb,
-  },
-  {
     name: "Typescript",
     description:
-      "Enhance JavaScript with static types, making code more understandable and reliable.",
+      "Build typed full-stack apps; my main language on CraftPortal and Forge.",
     rating: 5,
     icon: Icons.typescript,
   },
   {
+    name: "React",
+    description:
+      "Build component-driven UIs, from client dashboards to shared component libraries.",
+    rating: 5,
+    icon: Icons.react,
+  },
+  {
+    name: "Next.js",
+    description:
+      "Ship full-stack apps with routing, API routes, and server rendering.",
+    rating: 5,
+    icon: Icons.nextjs,
+  },
+  {
     name: "Javascript",
     description:
-      "Create interactive and dynamic web experiences with the versatile scripting language.",
+      "Write the frontend and Node.js code behind most of my web work.",
     rating: 5,
     icon: Icons.javascript,
   },
   {
+    name: "Python",
+    description:
+      "My first language; I use it for problem solving, data work, and tooling.",
+    rating: 4,
+    icon: Icons.python,
+  },
+  {
+    name: "C++",
+    description:
+      "Write object-oriented, concurrent code, like the mission logic in my drone ground control system.",
+    rating: 4,
+    icon: Icons.cplusplus,
+  },
+  {
+    name: "Qt",
+    description:
+      "Build cross-platform desktop GUIs with Qt and QML for real-time operator tools.",
+    rating: 4,
+    icon: Icons.qt,
+  },
+  {
+    name: "Node.js",
+    description:
+      "Run server-side JavaScript for APIs and backend services.",
+    rating: 4,
+    icon: Icons.nodejs,
+  },
+  {
+    name: "PostgreSQL",
+    description:
+      "Design relational schemas, write SQL, and add row-level security and pgvector search.",
+    rating: 4,
+    icon: Icons.postgresql,
+  },
+  {
+    name: "Supabase",
+    description:
+      "Build on Postgres, Auth, Storage, and Edge Functions as a full backend.",
+    rating: 4,
+    icon: Icons.supabase,
+  },
+  {
+    name: "express.js",
+    description:
+      "Build REST APIs quickly on Node.js.",
+    rating: 4,
+    icon: Icons.express,
+  },
+  {
+    name: "Material UI",
+    description:
+      "Build consistent interfaces with MUI components and theming.",
+    rating: 4,
+    icon: Icons.mui,
+  },
+  {
+    name: "Git",
+    description:
+      "Work in branches and pull requests with code review and CI.",
+    rating: 4,
+    icon: Icons.git,
+  },
+  {
     name: "HTML 5",
     description:
-      "Structure web content beautifully with the latest version of HyperText Markup Language.",
+      "Write semantic, accessible markup.",
     rating: 4,
     icon: Icons.html5,
   },
   {
     name: "CSS 3",
     description:
-      "Style web pages creatively with the latest iteration of Cascading Style Sheets.",
+      "Build responsive layouts that work across devices.",
     rating: 4,
     icon: Icons.css3,
   },
   {
-    name: "React Native",
+    name: "MongoDB",
     description:
-      "Develop cross-platform mobile apps using React for consistent and engaging experiences.",
-    rating: 4,
-    icon: Icons.react,
-  },
-  {
-    name: "Angular",
-    description:
-      "Build dynamic web apps with a TypeScript-based open-source framework by Google.",
+      "Model and query document data in MERN applications.",
     rating: 3,
-    icon: Icons.angular,
+    icon: Icons.mongodb,
   },
   {
-    name: "Redux",
+    name: "Playwright",
     description:
-      "Manage app state effectively using a predictable and centralized state container.",
-    rating: 4,
-    icon: Icons.redux,
-  },
-  {
-    name: "Socket.io",
-    description:
-      "Enable real-time, bidirectional communication between clients and servers effortlessly.",
+      "Write end-to-end tests that cover real user flows.",
     rating: 3,
-    icon: Icons.socketio,
+    icon: Icons.playwright,
   },
   {
-    name: "Material UI",
+    name: "Vitest",
     description:
-      "Create stunning and responsive UIs with a popular React UI framework.",
-    rating: 4,
-    icon: Icons.mui,
-  },
-
-  {
-    name: "Tailwind CSS",
-    description:
-      "Design beautiful, modern websites faster with a utility-first CSS framework.",
-    rating: 5,
-    icon: Icons.tailwindcss,
-  },
-  {
-    name: "AWS",
-    description:
-      "Utilize Amazon Web Services to build and deploy scalable, reliable, and secure applications.",
+      "Write fast unit tests for TypeScript code.",
     rating: 3,
-    icon: Icons.amazonaws,
+    icon: Icons.vitest,
   },
   {
-    name: "Bootstrap",
+    name: "Storybook",
     description:
-      "Quickly create responsive and appealing web designs using a popular CSS framework.",
+      "Develop and document reusable UI components in isolation.",
+    rating: 3,
+    icon: Icons.storybook,
+  },
+  {
+    name: "Vite",
+    description:
+      "Build and bundle modern frontend apps.",
+    rating: 3,
+    icon: Icons.vite,
+  },
+  {
+    name: "Docker",
+    description:
+      "Containerize apps for consistent local and deployed environments.",
+    rating: 3,
+    icon: Icons.docker,
+  },
+  {
+    name: "Azure",
+    description:
+      "Deploy web apps and API services to Azure.",
+    rating: 3,
+    icon: Icons.azure,
+  },
+  {
+    name: "OpenAI",
+    description:
+      "Integrate LLM APIs and embeddings into real product features.",
+    rating: 3,
+    icon: Icons.openai,
+  },
+  {
+    name: "PyTorch",
+    description:
+      "Train and experiment with machine learning models.",
     rating: 2,
-    icon: Icons.bootstrap,
-  },
-  {
-    name: "MySQL",
-    description:
-      "Manage and organize relational databases efficiently for data-driven applications.",
-    rating: 2,
-    icon: Icons.mysql,
-  },
-  {
-    name: "Netlify",
-    description:
-      "Manage and organize relational databases efficiently for data-driven applications.",
-    rating: 4,
-    icon: Icons.netlify,
+    icon: Icons.pytorch,
   },
 ];
 
