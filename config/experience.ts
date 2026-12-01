@@ -49,7 +49,7 @@ export const experiences: ExperienceInterface[] = [
     achievements: [
       "Implemented multi-drone waypoint mission management and command-and-control (C2) logic, tested against ArduPilot SITL simulation and then used to command a physical drone (arm, takeoff, waypoint) at a live flight test.",
       "Fixed a concurrency bug where simultaneous missions overwrote a single shared guided-state slot by moving to per-drone mission tracking.",
-      "Built the live drone tracking panel and map display that surfaced real-time MAVLink telemetry received over UDP (battery, position, connection status) to the operator.",
+      "Built the live drone tracking panel and NASA World Wind map display that surfaced real-time MAVLink telemetry received over UDP (battery, position, connection status) to the operator.",
       "Redesigned the command menu bar into reusable, object-oriented QML components, cutting it from 526 to 177 lines.",
     ],
     skills: ["C++", "Qt", "QML", "Python", "MAVLink", "Git"],

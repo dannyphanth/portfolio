@@ -92,7 +92,7 @@ export const Projects: ProjectInterface[] = [
       {
         title: "Ground Control System Interface",
         description:
-          "Cross-platform Qt (C++) GUI with an interactive map, telemetry display, and drone tracking panel.",
+          "Cross-platform Qt (C++) GUI with an interactive NASA World Wind map, telemetry display, and drone tracking panel.",
         imgArr: ["/projects/ground-control/gcs-interface.png"],
       },
       {
@@ -111,7 +111,7 @@ export const Projects: ProjectInterface[] = [
     descriptionDetails: {
       paragraphs: [
         "At Cal Poly Pomona's Autonomous Vehicle Lab, I worked on a team of 10 building a cross-platform ground control system for drones in object-oriented C++ with Qt/QML and Python. The project was a collaboration with Lockheed Martin, and we presented our progress to their engineers each semester.",
-        "My main area was multi-drone mission management and command-and-control: turning the waypoints an operator plans on the map into commands each drone executes. I also built the live tracking panel and map display that shows each drone's real-time MAVLink telemetry (battery, position, and connection status) received over UDP.",
+        "My main area was multi-drone mission management and command-and-control: turning the waypoints an operator plans on the map into commands each drone executes. I also built the live tracking panel and the map display, built on NASA's World Wind, that shows each drone's real-time MAVLink telemetry (battery, position, and connection status) received over UDP.",
         "The hardest problem I worked on was a concurrency bug: starting a mission on a second drone interrupted the first one, because guided-mission state lived in a single shared slot. I replaced it with per-drone mission tracking and verified the fix by running concurrent missions against ArduPilot's SITL simulator.",
         "At the end of the term we took the system to a flight field and used it to command a real drone for the first time: arm, takeoff, and fly a waypoint planned in the mission planner.",
       ],
@@ -119,7 +119,7 @@ export const Projects: ProjectInterface[] = [
         "Implemented multi-drone waypoint mission management and command-and-control (C2) logic",
         "Fixed a concurrency bug by moving from a shared guided-state slot to per-drone mission tracking",
         "Tested against ArduPilot SITL, then commanded a physical drone at a live flight test",
-        "Built the live tracking panel and map display for real-time MAVLink telemetry over UDP",
+        "Built the live tracking panel and NASA World Wind map display for real-time MAVLink telemetry over UDP",
         "Refactored the command menu bar into reusable QML components, from 526 to 177 lines",
         "Presented progress to Lockheed Martin engineers each semester",
       ],
