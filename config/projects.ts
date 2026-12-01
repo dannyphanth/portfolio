@@ -46,6 +46,7 @@ export const Projects: ProjectInterface[] = [
         description:
           "Mentees ask questions and get streamed answers grounded in their mentor's published guides, with source chips linking back to the guide sections used.",
         imgArr: ["/projects/forge/ask-ai.png"],
+        videoArr: ["/projects/forge/ask-ai.mp4"],
       },
       {
         title: "Mentor Guides",
@@ -54,9 +55,9 @@ export const Projects: ProjectInterface[] = [
         imgArr: ["/projects/forge/guides.png"],
       },
       {
-        title: "Mentor and Mentee Dashboards",
+        title: "Mentor Dashboard",
         description:
-          "Role-based views for mentors and mentees backed by a Postgres schema and API routes I designed.",
+          "The mentor's view of every mentee at a glance, with check-in status and mood trends, backed by a Postgres schema and API routes I designed.",
         imgArr: ["/projects/forge/dashboard.png"],
       },
     ],
