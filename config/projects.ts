@@ -93,14 +93,16 @@ export const Projects: ProjectInterface[] = [
       {
         title: "Ground Control System Interface",
         description:
-          "Cross-platform Qt (C++) GUI with an interactive NASA World Wind map, telemetry display, and drone tracking panel.",
+          "Cross-platform Qt (C++) GUI with an interactive NASA World Wind map, telemetry display, and drone tracking panel. In the clip, the system rejects a takeoff until the drone is armed, then arms it and takes off in ArduPilot SITL simulation.",
         imgArr: ["/projects/ground-control/gcs-interface.png"],
+        videoArr: ["/projects/ground-control/command-control.mp4"],
       },
       {
         title: "Multi-Drone Mission Planning",
         description:
-          "Planning waypoint missions on the map and running them on multiple drones at once.",
-        imgArr: ["/projects/ground-control/mission-planning.png"],
+          "Planning waypoint routes for several drones and sending them out, then watching the drones fly their missions at the same time in ArduPilot SITL simulation (shown at 2x speed).",
+        imgArr: [],
+        videoArr: ["/projects/ground-control/mission-planning.mp4"],
       },
       {
         title: "Live Flight Test",
