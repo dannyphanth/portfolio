@@ -74,7 +74,7 @@ export default function Project({ params }: ProjectPageProps) {
           >
             <Image
               src={profileImg}
-              alt={"naman"}
+              alt={"Daniel Caceres"}
               width={42}
               height={42}
               className="rounded-full bg-background"
