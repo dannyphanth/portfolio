@@ -105,10 +105,10 @@ export const Projects: ProjectInterface[] = [
         videoArr: ["/projects/ground-control/mission-planning.mp4"],
       },
       {
-        title: "Live Flight Test",
+        title: "Flight Test Day",
         description:
-          "Commanding a physical drone (arm, takeoff, waypoint) from the ground control system at the end-of-term flight test.",
-        imgArr: ["/projects/ground-control/flight-test.png"],
+          "One of our team's drones being prepped at the flight field, where we used the ground control system to arm, take off, and fly a waypoint for the first time.",
+        imgArr: ["/projects/ground-control/flight-test.jpg"],
       },
     ],
     descriptionDetails: {
