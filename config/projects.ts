@@ -107,7 +107,7 @@ export const Projects: ProjectInterface[] = [
       {
         title: "Flight Test Day",
         description:
-          "One of our team's drones being prepped at the flight field, where we used the ground control system to arm, take off, and fly a waypoint for the first time.",
+          "Our team's VTOL drone being prepped at the flight field, where we used the ground control system to arm, take off, and fly a waypoint for the first time.",
         imgArr: ["/projects/ground-control/flight-test.jpg"],
       },
     ],
