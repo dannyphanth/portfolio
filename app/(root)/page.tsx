@@ -20,8 +20,8 @@ import { cn } from "@/lib/utils";
 const profileImg = "/DannyImagePortfolio.JPG";
 
 export const metadata: Metadata = {
-  title: `${pagesConfig.home.metadata.title} | Modern Next.js Developer Portfolio Template`,
-  description: `${pagesConfig.home.metadata.description} This open-source Next.js portfolio template is customizable to showcase your skills and projects.`,
+  title: `${pagesConfig.home.metadata.title}`,
+  description: siteConfig.description,
   alternates: {
     canonical: siteConfig.url,
   },
@@ -35,28 +35,10 @@ export default function IndexPage() {
     name: siteConfig.authorName,
     url: siteConfig.url,
     image: siteConfig.ogImage,
-    jobTitle: "Full Stack Developer",
-    sameAs: [siteConfig.links.github, siteConfig.links.twitter],
+    jobTitle: "Software Engineer",
+    sameAs: [siteConfig.links.github, siteConfig.links.linkedin],
   };
 
-  // Structured data for website as a software application (template)
-  const softwareSchema = {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: "Next.js Portfolio Template",
-    applicationCategory: "DeveloperApplication",
-    operatingSystem: "Web",
-    offers: {
-      "@type": "Offer",
-      price: "0",
-      priceCurrency: "USD",
-    },
-    author: {
-      "@type": "Person",
-      name: siteConfig.authorName,
-      url: siteConfig.url,
-    },
-  };
 
   return (
     <ClientPageWrapper>
@@ -64,11 +46,6 @@ export default function IndexPage() {
         id="schema-person"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
-      />
-      <Script
-        id="schema-software"
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}
       />
 
       <section className="space-y-6 pb-8 pt-6 mb-0 md:pb-12 md:py-20 lg:py-32 h-screen flex items-center">
@@ -95,6 +72,14 @@ export default function IndexPage() {
             className="font-heading text-base sm:text-xl md:text-xl lg:text-2xl"
           >
             Software Engineer
+          </AnimatedText>
+          <AnimatedText
+            as="p"
+            delay={0.5}
+            className="max-w-[42rem] text-muted-foreground sm:text-lg"
+          >
+            I build full-stack products and real-time systems, from React and
+            TypeScript web apps to C++ drone ground control software.
           </AnimatedText>
 
           <div className="flex flex-col mt-10 items-center justify-center sm:flex-row sm:space-x-4 gap-3">
