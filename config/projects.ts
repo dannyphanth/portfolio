@@ -94,7 +94,7 @@ export const Projects: ProjectInterface[] = [
         title: "Ground Control System Interface",
         description:
           "Cross-platform Qt (C++) GUI with an interactive NASA World Wind map, telemetry display, and drone tracking panel. In the clip, the system rejects a takeoff until the drone is armed, then arms it and takes off in ArduPilot SITL simulation.",
-        imgArr: ["/projects/ground-control/gcs-interface.png"],
+        imgArr: [],
         videoArr: ["/projects/ground-control/command-control.mp4"],
       },
       {
