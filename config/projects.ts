@@ -144,13 +144,13 @@ export const Projects: ProjectInterface[] = [
       {
         title: "Instructor Dashboard",
         description:
-          "The frontend dashboard where the computer vision model's engagement signals show up during a live lecture.",
+          "The teacher dashboard during a live lecture. When the computer vision pipeline flags a student as disengaged, their seat lights up, the engagement map updates, and the event shows up next to the live transcript. Shown with demo students.",
         imgArr: ["/projects/classassist/dashboard.png"],
       },
       {
-        title: "Missed-Material Notes",
+        title: "Student Catch-Up",
         description:
-          "Notes generated from the lecture transcription for the parts students missed.",
+          "What a student sees after looking away: a private check-in summarizing what they missed, built from the lecture transcript, with quick follow-ups like \"Explain it simpler\" or \"Quiz me on this.\" Shown with demo data.",
         imgArr: ["/projects/classassist/notes.png"],
       },
     ],
