@@ -61,7 +61,20 @@ export type ValidSkills =
   | "Framer Motion"
   | "C++"
   | "Qt"
-  | "RESTful API";
+  | "RESTful API"
+  | "Vite"
+  | "Vitest"
+  | "Playwright"
+  | "Pandas"
+  | "OpenAI"
+  | "Claude"
+  | "pgvector"
+  | "Zod"
+  | "Turborepo"
+  | "Oracle Cloud"
+  | "Computer Vision"
+  | "MAVLink"
+  | "QML";
 
 export type ValidCategory =
   | "Full Stack"
@@ -71,7 +84,9 @@ export type ValidCategory =
   | "Web Dev"
   | "Mobile Dev"
   | "3D Modeling"
-  | "Software Dev";
+  | "Software Dev"
+  | "AI/ML"
+  | "Data";
 
 export type ValidExpType = "Personal" | "Professional";
 

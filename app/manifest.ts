@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Daniel Caceres Portfolio",
     short_name: "Daniel's Portfolio",
     description:
-      "Daniel Caceres's modern developer portfolio built with Next.js - Software Engineer",
+      "Daniel Caceres, software engineer building full-stack products and real-time systems.",
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",
@@ -25,13 +25,11 @@ export default function manifest(): MetadataRoute.Manifest {
     ],
     categories: [
       "portfolio",
-      "template",
       "development",
       "nextjs",
       "react",
       "developer",
       "web development",
-      "open source",
     ],
     lang: "en",
     dir: "ltr",
