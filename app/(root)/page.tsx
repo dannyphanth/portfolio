@@ -78,8 +78,7 @@ export default function IndexPage() {
             delay={0.5}
             className="max-w-[42rem] text-muted-foreground sm:text-lg"
           >
-            I build full-stack products and real-time systems, from React and
-            TypeScript web apps to C++ drone ground control software.
+            Software engineer building full-stack products for real users.
           </AnimatedText>
 
           <div className="flex flex-col mt-10 items-center justify-center sm:flex-row sm:space-x-4 gap-3">
