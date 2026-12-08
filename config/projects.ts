@@ -421,10 +421,16 @@ export const Projects: ProjectInterface[] = [
     shortDescription:
       "1st place, Datathon Track at the Oracle AnDackaThon (10 teams): SQL analysis of San Francisco EMS dispatch data on Oracle Cloud to find gaps in healthcare access.",
     techStack: ["SQL", "Oracle Cloud"],
-    startDate: new Date("2025-04-01"),
-    endDate: new Date("2025-04-01"),
+    startDate: new Date("2026-04-01"),
+    endDate: new Date("2026-04-01"),
     companyLogoImg: "/projects/oracle-andackathon/logo.png",
     pagesInfoArr: [
+      {
+        title: "1st Place, Datathon Track",
+        description:
+          "Our team (Team 5, Fly High Angela) after winning the Datathon Track out of 10 teams.",
+        imgArr: ["/projects/oracle-andackathon/first-place.jpg"],
+      },
       {
         title: "Scoring Every Neighborhood",
         description:
@@ -446,8 +452,9 @@ export const Projects: ProjectInterface[] = [
       {
         title: "Final Presentation",
         description:
-          "Our deck for the judging panel, including what a new hospital would need beyond the building itself: zoning, roads, transit, power, water, and parking.",
+          "Presenting our deck to the judging panel, including what a new hospital would need beyond the building itself: zoning, roads, transit, power, water, and parking.",
         imgArr: [
+          "/projects/oracle-andackathon/presenting.jpg",
           "/projects/oracle-andackathon/title-slide.png",
           "/projects/oracle-andackathon/conclusion.png",
         ],
