@@ -426,16 +426,31 @@ export const Projects: ProjectInterface[] = [
     companyLogoImg: "/projects/oracle-andackathon/logo.png",
     pagesInfoArr: [
       {
-        title: "EMS Dispatch Analysis",
+        title: "Scoring Every Neighborhood",
         description:
-          "Oracle Spatial queries over San Francisco EMS dispatch data.",
-        imgArr: ["/projects/oracle-andackathon/analysis.png"],
+          "We combined five years of EMS dispatch calls, response times, crime incidents, hospital locations, and hospital diversions into one weighted SQL score for each of San Francisco's 30 neighborhoods.",
+        imgArr: [
+          "/projects/oracle-andackathon/sql-process.png",
+          "/projects/oracle-andackathon/scores.png",
+        ],
+      },
+      {
+        title: "Mapping the Gaps",
+        description:
+          "Mapping high-priority EMS calls against current hospital locations showed where people wait longest for care. The most underserved neighborhoods were Visitacion Valley, Outer Sunset, Treasure Island, Excelsior, and Bayview.",
+        imgArr: [
+          "/projects/oracle-andackathon/emergencies-vs-hospitals.png",
+          "/projects/oracle-andackathon/best-places.png",
+        ],
       },
       {
         title: "Final Presentation",
         description:
-          "The analysis we presented to a panel of Oracle engineers.",
-        imgArr: ["/projects/oracle-andackathon/slides.png"],
+          "Our deck for the judging panel, including what a new hospital would need beyond the building itself: zoning, roads, transit, power, water, and parking.",
+        imgArr: [
+          "/projects/oracle-andackathon/title-slide.png",
+          "/projects/oracle-andackathon/conclusion.png",
+        ],
       },
     ],
     descriptionDetails: {
