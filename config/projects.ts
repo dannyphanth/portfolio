@@ -37,8 +37,8 @@ export const Projects: ProjectInterface[] = [
     shortDescription:
       "A mentorship platform in Next.js and TypeScript with an Ask AI feature built as pgvector RAG over mentors' own guides, streamed through Claude.",
     techStack: ["Next.js", "Typescript", "React", "PostgreSQL", "Supabase", "pgvector", "OpenAI", "Claude", "Zod", "Vitest"],
-    startDate: new Date("2026-01-01"),
-    endDate: new Date("2026-12-31"),
+    startDate: new Date("2026-01-01T12:00:00"),
+    endDate: new Date("2026-12-31T12:00:00"),
     companyLogoImg: "/projects/forge/logo.png",
     pagesInfoArr: [
       {
@@ -86,8 +86,8 @@ export const Projects: ProjectInterface[] = [
     shortDescription:
       "A cross-platform drone ground control system in C++ and Qt/QML, built with a team of 10 in collaboration with Lockheed Martin, tested in simulation and flown on a real drone.",
     techStack: ["C++", "Qt", "QML", "Python", "MAVLink", "Git"],
-    startDate: new Date("2025-02-01"),
-    endDate: new Date("2026-05-01"),
+    startDate: new Date("2025-02-01T12:00:00"),
+    endDate: new Date("2026-05-01T12:00:00"),
     companyLogoImg: "/projects/ground-control/logo.png",
     pagesInfoArr: [
       {
@@ -137,8 +137,8 @@ export const Projects: ProjectInterface[] = [
       "BroncoHacks 2026 Best AI/ML Award (~50 teams): an AI classroom assistant that uses computer vision to flag student disengagement and generates notes on material students missed.",
     githubLink: "https://github.com/Samuaray/ClassAssist.AI",
     techStack: ["React", "Python", "Computer Vision"],
-    startDate: new Date("2026-05-01"),
-    endDate: new Date("2026-05-01"),
+    startDate: new Date("2026-05-01T12:00:00"),
+    endDate: new Date("2026-05-01T12:00:00"),
     companyLogoImg: "/projects/classassist/logo.png",
     pagesInfoArr: [
       {
@@ -176,8 +176,8 @@ export const Projects: ProjectInterface[] = [
     shortDescription:
       "A B2B platform for custom millwork shops. I'm building v2 as one of two engineers, including most of the shop owner portal, shared React components, and auth security fixes.",
     techStack: ["Typescript", "React", "Vite", "Material UI", "Supabase", "PostgreSQL", "Playwright", "Storybook", "Turborepo"],
-    startDate: new Date("2026-09-01"),
-    endDate: new Date("2026-12-31"),
+    startDate: new Date("2026-09-01T12:00:00"),
+    endDate: new Date("2026-12-31T12:00:00"),
     companyLogoImg: "/projects/craftportal/logo.png",
     pagesInfoArr: [
       {
@@ -237,8 +237,8 @@ export const Projects: ProjectInterface[] = [
       "Typescript",
       "Azure",
     ],
-    startDate: new Date("2025-03-01"),
-    endDate: new Date("2025-05-01"),
+    startDate: new Date("2025-03-01T12:00:00"),
+    endDate: new Date("2025-05-01T12:00:00"),
     companyLogoImg: "/projects/resonant-health/logo.png",
     pagesInfoArr: [
       {
@@ -301,8 +301,8 @@ export const Projects: ProjectInterface[] = [
       "Javascript",
       "RESTful API",
     ],
-    startDate: new Date("2023-06-01"),
-    endDate: new Date("2023-08-01"),
+    startDate: new Date("2023-06-01T12:00:00"),
+    endDate: new Date("2023-08-01T12:00:00"),
     companyLogoImg: "/projects/collision-injury/logo.png",
     pagesInfoArr: [
       {
@@ -368,8 +368,8 @@ export const Projects: ProjectInterface[] = [
       "HTML 5",
       "CSS 3",
     ],
-    startDate: new Date("2025-03-01"),
-    endDate: new Date("2026-05-01"),
+    startDate: new Date("2025-03-01T12:00:00"),
+    endDate: new Date("2026-05-01T12:00:00"),
     companyLogoImg: "/projects/dsai-club/logo.png",
     pagesInfoArr: [
       {
@@ -421,8 +421,8 @@ export const Projects: ProjectInterface[] = [
     shortDescription:
       "1st place, Datathon Track at the Oracle AnDackaThon (10 teams): SQL analysis of San Francisco EMS dispatch data on Oracle Cloud to find gaps in healthcare access.",
     techStack: ["SQL", "Oracle Cloud"],
-    startDate: new Date("2026-04-01"),
-    endDate: new Date("2026-04-01"),
+    startDate: new Date("2026-04-01T12:00:00"),
+    endDate: new Date("2026-04-01T12:00:00"),
     companyLogoImg: "/projects/oracle-andackathon/logo.png",
     pagesInfoArr: [
       {
@@ -436,8 +436,8 @@ export const Projects: ProjectInterface[] = [
         description:
           "We combined five years of EMS dispatch calls, response times, crime incidents, hospital locations, and hospital diversions into one weighted SQL score for each of San Francisco's 30 neighborhoods.",
         imgArr: [
-          "/projects/oracle-andackathon/sql-process.png",
-          "/projects/oracle-andackathon/scores.png",
+          "/projects/oracle-andackathon/slide-sql-process.png",
+          "/projects/oracle-andackathon/slide-scores.png",
         ],
       },
       {
@@ -445,8 +445,8 @@ export const Projects: ProjectInterface[] = [
         description:
           "Mapping high-priority EMS calls against current hospital locations showed where people wait longest for care. The most underserved neighborhoods were Visitacion Valley, Outer Sunset, Treasure Island, Excelsior, and Bayview.",
         imgArr: [
-          "/projects/oracle-andackathon/emergencies-vs-hospitals.png",
-          "/projects/oracle-andackathon/best-places.png",
+          "/projects/oracle-andackathon/slide-emergencies-vs-hospitals.png",
+          "/projects/oracle-andackathon/slide-best-places.png",
         ],
       },
       {
@@ -455,8 +455,7 @@ export const Projects: ProjectInterface[] = [
           "Presenting our deck to the judging panel, including what a new hospital would need beyond the building itself: zoning, roads, transit, power, water, and parking.",
         imgArr: [
           "/projects/oracle-andackathon/presenting.jpg",
-          "/projects/oracle-andackathon/title-slide.png",
-          "/projects/oracle-andackathon/conclusion.png",
+          "/projects/oracle-andackathon/slide-conclusion.png",
         ],
       },
     ],

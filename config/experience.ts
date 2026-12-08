@@ -20,7 +20,7 @@ export const experiences: ExperienceInterface[] = [
     position: "Software Engineer (Freelance)",
     company: "CraftPortal",
     location: "Remote",
-    startDate: new Date("2026-09-01"),
+    startDate: new Date("2026-09-01T12:00:00"),
     endDate: "Present",
     description: [
       "Building v2 of CraftPortal, a B2B platform a client's millwork shop already runs on in v1, as one of two engineers.",
@@ -40,8 +40,8 @@ export const experiences: ExperienceInterface[] = [
     position: "Software Engineer, UAV Ground Control System",
     company: "Cal Poly Pomona Autonomous Vehicle Lab",
     location: "Pomona, CA",
-    startDate: new Date("2025-02-01"),
-    endDate: new Date("2026-05-01"),
+    startDate: new Date("2025-02-01T12:00:00"),
+    endDate: new Date("2026-05-01T12:00:00"),
     description: [
       "Helped build a cross-platform UAV ground control system in object-oriented C++ with Qt/QML and Python on a team of 10, in collaboration with Lockheed Martin.",
       "Delivered iteratively in an Agile workflow and presented progress to Lockheed Martin engineers each semester.",
@@ -60,8 +60,8 @@ export const experiences: ExperienceInterface[] = [
     position: "Software Engineer Intern",
     company: "Resonant Health AI",
     location: "Los Angeles, CA",
-    startDate: new Date("2025-03-01"),
-    endDate: new Date("2025-05-01"),
+    startDate: new Date("2025-03-01T12:00:00"),
+    endDate: new Date("2025-05-01T12:00:00"),
     description: [
       "Built an AI-powered clinical chatbot in Next.js and TypeScript on Azure OpenAI (GPT-4o) that generated structured SOAP and H&P notes for clinicians.",
       "Worked in a HIPAA-regulated clinical environment.",
@@ -80,8 +80,8 @@ export const experiences: ExperienceInterface[] = [
     position: "Software Engineer Intern",
     company: "Collision and Injury Dynamics, Inc.",
     location: "Torrance, CA",
-    startDate: new Date("2023-06-01"),
-    endDate: new Date("2023-08-01"),
+    startDate: new Date("2023-06-01T12:00:00"),
+    endDate: new Date("2023-08-01T12:00:00"),
     description: [
       "Built an internal MERN case-management tool for engineering staff that replaced a manual Excel-based workflow.",
     ],
