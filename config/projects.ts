@@ -183,26 +183,28 @@ export const Projects: ProjectInterface[] = [
       {
         title: "Shop Dashboard",
         description:
-          "Live counts of active and delivered projects, plus a list of projects needing attention because of near deadlines or overdue milestones.",
+          "The shop owner's home screen: revenue, active projects, and open proposals at a glance, plus projects that need attention because they're on hold or behind on a milestone. Shown with demo data.",
         imgArr: ["/projects/craftportal/dashboard.png"],
       },
       {
         title: "Proposal Wizard",
         description:
-          "A four-step wizard for building a proposal (customer, line items, terms, review) that emails it to the customer when sent.",
+          "A four-step wizard for building a proposal (customer, line items, terms, review) with a live preview of what the customer will see. Sending it emails the proposal to the customer.",
         imgArr: ["/projects/craftportal/proposal-wizard.png"],
+        videoArr: ["/projects/craftportal/proposal-wizard.mp4"],
       },
       {
-        title: "Projects and Milestones",
+        title: "Project Designs",
         description:
-          "Project tracking with milestones that can be created, edited, and reordered.",
-        imgArr: ["/projects/craftportal/projects.png"],
+          "Uploading a shop drawing to a project, reviewing it in the built-in PDF viewer, and sharing it with the customer for approval.",
+        imgArr: [],
+        videoArr: ["/projects/craftportal/project-designs.mp4"],
       },
       {
-        title: "Component Library",
+        title: "Customers",
         description:
-          "Shared React components documented in Storybook.",
-        imgArr: ["/projects/craftportal/storybook.png"],
+          "The shop's customer list, with search, active and archived views, and a table or card layout.",
+        imgArr: ["/projects/craftportal/customers.png"],
       },
     ],
     descriptionDetails: {
