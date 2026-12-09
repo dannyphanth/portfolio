@@ -23,7 +23,7 @@ export const pagesConfig: PagesConfig = {
   },
   skills: {
     title: "Skills",
-    description: "Key skills that define my professional identity.",
+    description: "What I work with, rated honestly.",
     metadata: {
       title: "Skills",
       description:
