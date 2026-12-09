@@ -33,6 +33,7 @@ import {
   Zap,
 } from "lucide-react";
 import { AiFillStar } from "react-icons/ai";
+import { FaDatabase } from "react-icons/fa";
 import { BiLaugh, BiSolidUser } from "react-icons/bi";
 import { BsInfoCircle, BsQuestionCircle } from "react-icons/bs";
 import {
@@ -79,6 +80,7 @@ import {
   SiStorybook,
   SiPytorch,
   SiOpenai,
+  SiOpenjdk,
 } from "react-icons/si";
 
 export const Icons = {
@@ -130,6 +132,9 @@ export const Icons = {
   storybook: SiStorybook,
   pytorch: SiPytorch,
   openai: SiOpenai,
+  java: SiOpenjdk,
+  sql: FaDatabase,
+  claude: Sparkles,
   angular: SiAngular,
   bootstrap: SiBootstrap,
   css3: SiCss3,

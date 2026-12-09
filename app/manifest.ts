@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Daniel Caceres Portfolio",
     short_name: "Daniel's Portfolio",
     description:
-      "Daniel Caceres, software engineer building full-stack products and real-time systems.",
+      "Daniel Caceres, software engineer building full-stack products for real users.",
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",

@@ -170,6 +170,27 @@ export const skillsUnsorted: skillsInterface[] = [
     icon: Icons.openai,
   },
   {
+    name: "SQL",
+    description:
+      "Write queries for analysis and app data, from Oracle Spatial at the AnDackaThon to Postgres row-level security policies.",
+    rating: 4,
+    icon: Icons.sql,
+  },
+  {
+    name: "Java",
+    description:
+      "Object-oriented programming and data structures through my CS coursework.",
+    rating: 3,
+    icon: Icons.java,
+  },
+  {
+    name: "Claude API",
+    description:
+      "Stream Claude responses into product features, like Forge's Ask AI.",
+    rating: 3,
+    icon: Icons.claude,
+  },
+  {
     name: "PyTorch",
     description:
       "Train and experiment with machine learning models.",

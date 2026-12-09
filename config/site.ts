@@ -3,7 +3,7 @@ export const siteConfig = {
   authorName: "Daniel Caceres",
   username: "dannyphanth",
   description:
-    "Daniel Caceres is a software engineer building full-stack products and real-time systems, from React and TypeScript web apps to C++ drone ground control software.",
+    "Daniel Caceres is a software engineer building full-stack products for real users.",
   url: "https://portfolio-daniel-caceres.vercel.app",
   links: {
     github: "https://github.com/dannyphanth",
